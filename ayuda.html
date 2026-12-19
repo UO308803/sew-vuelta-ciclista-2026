@@ -16,23 +16,36 @@
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" href="multimedia/favicon.png" />
+    
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
 </head>
 
 <body>
     <!-- contenido de ayuda.html  -->
     <header>
         <h1><a href="index.html" title="Página principal">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
         <nav>
             <a href="index.html" title="Índice de la página web">Inicio</a>
             <a href="ciclista.html" title="Información de los ciclistas que compiten en La Vuelta">Ciclista</a>
             <a href="equipo.html" title="Información de los equipos que compiten en La Vuelta">Equipo</a>
             <a href="etapa.html" title="Información sobre las distintas etapas de La Vuelta">Etapa</a>
             <a href="meteorologia.html" title="Datos meteorológicos pertinentes a La Vuelta">Meteorología</a>
-            <a href="clasificaciones.html" title="Clasificaciones de los distintos competidores">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Clasificaciones de los distintos competidores">Clasificaciones</a>
             <a href="juegos.html" title="Juegos temáticos ?">Juegos</a>
             <a href="ayuda.html" aria-current="page" title="Asistencia para la navegación y uso de la página">Ayuda</a>
         </nav>
     </header>
+    <!--Herramientas-->
+    <div>
+        <search>
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="Imagen lupa"></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar...">
+        </search>
+        <a href="php/admin.php" title="Admin"><img src="multimedia/admin.png" alt="icono admin" width="16"
+                height="16">Admin</a>
+    </div>
     <nav aria-label="migas">
         <ol>
             <li><a href="index.html" title="Índice de la página web">Inicio</a></li>
@@ -44,11 +57,7 @@
         <h2>Ayuda</h2>
         <section>
             <h3>Inicio</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
-                ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                deserunt mollit anim id est laborum.</p>
+            <p>Punto inicial de la página web. Contiene instantáneas de LaVuelta2026 y noticias relacionadas.</p>
         </section>
         <section>
             <h3>Ciclista</h3>
@@ -56,31 +65,19 @@
         </section>
         <section>
             <h3>Equipo</h3>
-            <p>Información breve de todos los ciclistas del equipo del ciclista destacado. </p>
+            <p>Información breve del equipo al que pertenece el ciclista destacado.</p>
         </section>
         <section>
             <h3>Etapa</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
-                ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                deserunt mollit anim id est laborum.</p>
+            <p>Tras seleccionar el archivo XML con todos los datos, muestra información sobre la etapa correspondiente de La Vuelta</p>
         </section>
         <section>
             <h3>Meteorología</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
-                ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                deserunt mollit anim id est laborum.</p>
+            <p>Incluye datos meteorológicos sobre el área de desarrollo de la etapa.</p>
         </section>
         <section>
             <h3>Clasificaciones</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
-                ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                deserunt mollit anim id est laborum.</p>
+            <p>Muestra una tabla de las clasificaciones de todos los corredores de La Vuelta 2026.</p>
         </section>
         <section>
             <h3>Juegos</h3>
@@ -88,11 +85,7 @@
         </section>
         <section>
             <h3>Ayuda</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
-                ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                deserunt mollit anim id est laborum.</p>
+            <p>Información de todas las páginas.</p>
         </section>
     </main>
     <footer>

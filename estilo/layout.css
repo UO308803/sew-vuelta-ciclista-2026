@@ -52,13 +52,13 @@ body main section:last-child h3 {
 }
 
 /*Especificidad 005*/
-body main section:has(article+article) {
+body main section:has(> article:nth-child(7)) {
     display: grid;
     grid-template-columns: auto auto auto auto;
 }
 
 /*Especificidad 006*/
-body main section:has(article+article) h3 {
+body main section:has(> article:nth-child(7)) h3 {
     grid-area: 1 / 1 / 2 / -1;
     /*This is technically the same as grid-start/end/ect but in a single line*/
 }
@@ -69,10 +69,11 @@ body {
     min-height: 100vh;
     grid-template-areas:
         "cabecera"
+        "herramientas"
         "migas"
         "contenido"
         "pie";
-    grid-template-rows: auto auto 1fr auto;
+    grid-template-rows: auto auto auto 1fr auto;
     margin: 0;
 }
 
@@ -91,6 +92,8 @@ body header+nav {
 
 /*Especificidad 002*/
 body main {
+    padding-left: 1em;
+    padding-right: 1em;
     grid-area: contenido;
 }
 
@@ -101,6 +104,27 @@ body footer {
     flex-direction: column;
     justify-content: space-around;
     align-items: center;
+}
+
+/*Especificidad 002*/
+header>button {
+    display: none;
+}
+
+/*Especificidad: 003*/
+main>section>div {
+    height: 220px;
+}
+
+/*Especificidad: 002*/
+div:has(search){
+    grid-area: herramientas;
+    display: flex;
+    flex-direction: row;
+    justify-self: right;
+    padding: 0.5%;
+    margin: 0.2em;
+    border: 0.1em solid;
 }
 
 @media (max-width: 1024px) {
@@ -122,10 +146,33 @@ body footer {
     }
 
     body header nav {
+        display: none;
         justify-content: space-between;
         width: 100%;
     }
 
+    /*Especificidad 002*/
+    header>button {
+        display: flex;
+    }
+
+    /*Especificidad: 011*/
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8em;
+    }
+
+    /*Especificidad: 003*/
+    main>section>div {
+        width: 100%
+    }
+
+    /*Especificidad: 002*/
+    div:has(search){
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
 @media (max-width: 768px) {
@@ -141,10 +188,26 @@ body footer {
     }
 
     /*Especificidad: 004*/
-    body header nav a{
-        display: flow;
+    body header nav {
+        display: none;
         align-items: center;
         flex-direction: column;
     }
-    
+
+    /*Especificidad 002*/
+    header>button {
+        display: flex;
+    }
+
+    /*Especificidad: 011*/
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    /*Especificidad: 003*/
+    main>section>div {
+        width: 100%
+    }
 }

@@ -8,7 +8,7 @@
         <tiempo_recorrido_ganador>04h 58' 01''</tiempo_recorrido_ganador>
         <velocidad_media_ganador unidades="Km/h">37,608634867</velocidad_media_ganador>
         <desnivel unidades="m">4890</desnivel>
-        <lugar_inicio>:La Calahorra</lugar_inicio>
+        <lugar_inicio>La Calahorra</lugar_inicio>
         <lugar_fin>Collado del Alguacil</lugar_fin>
         <tipo_etapa>Etapa de Montaña</tipo_etapa>
         <referencias>
@@ -17,19 +17,14 @@
             <referencia>https://es.wikipedia.org/wiki/Vuelta_a_Espa%C3%B1a</referencia>
         </referencias>
         <fotografias_etapa>
-            <fotografia_etapa>img1.jpg</fotografia_etapa>
-            <fotografia_etapa>img2.jpg</fotografia_etapa>
-            <fotografia_etapa>img3.jpg</fotografia_etapa>
+            <fotografia_etapa>multimedia/img1.jpg</fotografia_etapa>
+            <fotografia_etapa>multimedia/img2.jpg</fotografia_etapa>
         </fotografias_etapa>
         <videos_etapa>
-            <video_etapa>vid1.mp4</video_etapa>
-            <video_etapa>vid2.mp4</video_etapa>
-            <video_etapa>vid3.mp4</video_etapa>
+            <video_etapa>multimedia/resumen.mp4</video_etapa>
         </videos_etapa>
         <sonidos_etapa>
-            <sonido_etapa>aud1.mp3</sonido_etapa>
-            <sonido_etapa>aud2.mp3</sonido_etapa>
-            <sonido_etapa>aud3.mp3</sonido_etapa>
+            <sonido_etapa>multimedia/podcast.mp3</sonido_etapa>
         </sonidos_etapa>
         <posicion_inicio>
             <latitud unidades="º">37,18</latitud>
